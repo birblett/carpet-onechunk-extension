@@ -19,8 +19,8 @@
     "StructureTemplateMixin",
     "TheEndGatewayBlockEntityMixin",
     "TrialSpawnerStateDataMixin",
-    "VaultBlockEntityMixin",
-    "VaultServerDataAccessor",
+    "TrialSpawnerMixin",
+    "VaultServerDataMixin",
     "VaultServerMixin",
     "ZombieMixin"
   ],
@@ -29,5 +29,5 @@
   },
   "overwrites": {
     "requireAnnotations": true
-	}
+  }
 }
