@@ -12,6 +12,7 @@
     "LivingEntityMixin",
     "MapItemMixin",
     "MapItemSavedDataMixin",
+    "MobMixin",
     "ProtoChunkMixin",
     "SculkVeinSpreaderConfigMixin",
     "ServerLevelMixin",
@@ -22,7 +23,7 @@
     "TrialSpawnerStateDataMixin",
     "VaultServerDataMixin",
     "VaultServerMixin",
-    "ZombieMixin"
+    "WorldGenRegionMixin"
   ],
   "injectors": {
     "defaultRequire": 1

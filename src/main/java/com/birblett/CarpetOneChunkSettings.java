@@ -67,10 +67,10 @@ public class CarpetOneChunkSettings {
     public static boolean noBarrierGatewayTeleport = false;
 
     @Rule(
-            options = { "none", "sword", "shovel" },
+            options = { "air", "sword", "shovel", "off" },
             categories = {FEATURE, ONECHUNK}
     )
-    public static String spearSpawnOverride = "none";
+    public static String spearSpawnOverride = "off";
 
     @Rule(
             categories = {FEATURE, ONECHUNK},
